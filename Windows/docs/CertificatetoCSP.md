@@ -33,8 +33,8 @@ Streamline the creation of custom Intune policies in CSP format for certificate 
 ## 📸 Screenshots
 
 <!-- Add screenshots of the tool here -->
-<!-- ![Certificate Details](../Pictures/CertificatetoCSP_Details.png) -->
-<!-- ![Intune Deployment](../Pictures/CertificatetoCSP_Deployment.png) -->
+![Certificate Details](Pictures/CertificatetoCSP_Details.png)
+![Intune Deployment](Pictures/CertificatetoCSP_IntuneDeployment.png)
 
 ---
 

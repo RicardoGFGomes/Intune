@@ -37,8 +37,8 @@ Simplify the process of creating EPM elevation rules by providing a visual inter
 ## 📸 Screenshots
 
 <!-- Add screenshots of the tool here -->
-<!-- ![File Attributes Tab](../Pictures/EPMRuleBuilder_FileAttributes.png) -->
-<!-- ![Intune Policy Tab](../Pictures/EPMRuleBuilder_IntunePolicy.png) -->
+![File Attributes Tab](Pictures/EPMRuleBuilder_FileAttributes.png)
+![Intune Policy Tab](Pictures/EPMRuleBuilder_IntunePolicy.png)
 
 ---
 

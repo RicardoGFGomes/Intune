@@ -31,8 +31,7 @@ Simplify the Windows Autopilot device registration workflow by providing a visua
 ## 📸 Screenshots
 
 <!-- Add screenshots of the tool here -->
-<!-- ![Device Information](../Pictures/AutopilotRegistrationGUID_DeviceInfo.png) -->
-<!-- ![Profile Selection](../Pictures/AutopilotRegistrationGUID_Profiles.png) -->
+![Device Information](Pictures/AutopilotRegistrationGUID_DeviceRegistration.png)
 
 ---
 
