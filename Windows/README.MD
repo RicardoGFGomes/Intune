@@ -8,10 +8,11 @@ This folder contains **standalone PowerShell scripts** used to perform targeted 
 
 ## 📜 Scripts
 
-| Script | Description |
-|--------|-------------|
-| [Convert-CertificatetoCSP.ps1](Convert-CertificatetoCSP.ps1) | A GUI-based utility that streamlines the creation of custom Intune policies in CSP format for certificate deployment. It extracts the details from a local certificate files (.cer, .crt, .der) and generates the required OMA-URI path and Base64 encoding, enabling you to either build policies manually using this information or deploying them directly to Intune using the Microsoft Graph API.|
-| [Start-AutopilotRegistrationGUID.ps1](Start-AutopilotRegistrationGUID.ps1) | A WPF GUI tool for managing Windows Autopilot device registrations. Connects to Microsoft Graph API to retrieve Autopilot profiles, extract OrderID group tags, and register devices with the appropriate profile assignments.|
+| Script | Description | Docs |
+|--------|-------------|------|
+| [Convert-CertificatetoCSP.ps1](Convert-CertificatetoCSP.ps1) | A GUI-based utility that streamlines the creation of custom Intune policies in CSP format for certificate deployment. It extracts the details from a local certificate files (.cer, .crt, .der) and generates the required OMA-URI path and Base64 encoding, enabling you to either build policies manually using this information or deploying them directly to Intune using the Microsoft Graph API.| [📖 Docs](docs/CertificatetoCSP.md) |
+| [Start-AutopilotRegistrationGUID.ps1](Start-AutopilotRegistrationGUID.ps1) | A WPF GUI tool for registering Windows devices into Windows Autopilot. Connects to Microsoft Graph API to retrieve Autopilot profiles, extract OrderID group tags, and register devices with the appropriate profile assignments.| [📖 Docs](docs/AutopilotRegistrationGUID.md) |
+| [Start-EPMRuleBuilder.ps1](Start-EPMRuleBuilder.ps1) | A WPF GUI tool for building Endpoint Privilege Management (EPM) elevation rules in Microsoft Intune. Uses the EPM Agent's EpmTools module to extract file metadata (hash, version, publisher, etc.) and connects to Microsoft Graph API to create new EPM policies or add rules to existing ones. Supports all elevation types (User Confirmed, Automatic, Deny, Support Approved, Elevate As Current User), certificate-based signature validation (direct upload, reusable settings, or upload as reusable setting), argument restrictions, and child process behavior configuration.| [📖 Docs](docs/EPMRuleBuilder.md) |
 
 ---
 
@@ -28,6 +29,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command "Invoke-Expression (Invok
 **Start-AutopilotRegistrationGUID.ps1:**
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -Command "Invoke-Expression (Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/RicardoGFGomes/Intune/refs/heads/main/Windows/Start-AutopilotRegistrationGUID.ps1' -UseBasicParsing).Content"
+```
+
+**Start-EPMRuleBuilder.ps1:**
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command "Invoke-Expression (Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/RicardoGFGomes/Intune/refs/heads/main/Windows/Start-EPMRuleBuilder.ps1' -UseBasicParsing).Content"
 ```
 
 ---
