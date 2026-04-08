@@ -16,6 +16,14 @@ This folder contains **standalone PowerShell scripts** used to perform targeted 
 
 ---
 
+## 🛠️ Projects
+
+| Project | Description | Docs |
+|---------|-------------|------|
+| [IntuneDiagnosticsHub](IntuneDiagnosticsHub/) | A comprehensive WPF-based troubleshooting and diagnostics toolkit for Windows devices managed by Microsoft Intune. Combines device information, event logs, Windows Update insights, service monitoring, IME timeline tracking, and built-in diagnostic tools into a single tabbed interface. Supports both window and system tray modes. Requires downloading the entire folder to run.| [📖 Docs](IntuneDiagnosticsHub/README.MD) |
+
+---
+
 ## 🚀 Running Scripts Directly from Repository
 
 You can execute any script directly from this repository without downloading it first. Use the following PowerShell command format:

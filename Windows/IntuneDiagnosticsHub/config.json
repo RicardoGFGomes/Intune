@@ -1,0 +1,164 @@
+{
+  "settings": {
+    "theme": "topnav",
+    "autoCheckUpdates": false,
+    "cleanupOnClose": false
+  },
+  "tools": {
+    "builtIn": {
+      "_comment": "SHA-256 hashes for built-in downloadable tools. Computed via Get-FileHash -Algorithm SHA256 (uses .NET System.Security.Cryptography.SHA256). Validated after download and before every launch.",
+      "_howToUpdate": [
+        "1. Download the new version of the tool from its official source.",
+        "2. Run: (Get-FileHash -LiteralPath '<path>' -Algorithm SHA256).Hash",
+        "3. Replace the hash value below and update the verified date."
+      ],
+      "DSRegTool": {
+        "hash": "9B2F247B7631A5DE4481B6769B307AD14B3A7970568C01F582AD174FB23A3975",
+        "source": "https://github.com/Azure-Samples/DSRegTool",
+        "file": "DSRegTool.ps1",
+        "verified": "2026-03-27",
+        "description": "Entra device join and hybrid diagnostics script"
+      },
+      "IntuneConnectivity": {
+        "hash": "9C669DF732F3528A3778EB1618BD024F065767948255D5226926DDB3BF51B732",
+        "source": "https://github.com/jbasuroy369/Intune-Script-Samples",
+        "file": "Test-IntuneConnectivity.ps1",
+        "verified": "2026-03-27",
+        "description": "Tests Intune service endpoint connectivity"
+      },
+      "SyncMLViewer": {
+        "hash": "820001D1E9129B3F171D40BE5277E600B5B2D5089E8207CEFCEBD066FCA0BB85",
+        "source": "https://github.com/okieselbach/SyncMLViewer",
+        "file": "SyncMLViewer.exe",
+        "verified": "2026-03-27 (v1.4.0)",
+        "description": "Captures and analyzes SyncML/OMA-DM protocol traffic",
+        "note": "Tool that captures and analyzes the SyncML protocol stream between the Windows client and the management system using ETW, simplifying troubleshooting by exposing protocol details, OMA‑URI validation, and applied settings."
+      }
+    },
+    "custom": []
+  },
+  "monitoredServices": [
+    {
+      "displayName": "Intune Management Extension",
+      "serviceName": "IntuneManagementExtension",
+      "recommended": "Automatic"
+    },
+    {
+      "displayName": "Device Management WAP Push",
+      "serviceName": "dmwappushservice",
+      "recommended": "Automatic"
+    },
+    {
+      "displayName": "WMI (Inventory)",
+      "serviceName": "Winmgmt",
+      "recommended": "Automatic"
+    },
+    {
+      "displayName": "Connected User Experiences",
+      "serviceName": "DiagTrack",
+      "recommended": "Automatic"
+    },
+    {
+      "displayName": "Windows Push Notifications",
+      "serviceName": "WpnService",
+      "recommended": "Automatic"
+    },
+    {
+      "displayName": "Windows Update",
+      "serviceName": "wuauserv",
+      "recommended": "Manual"
+    },
+    {
+      "displayName": "Update Orchestrator",
+      "serviceName": "UsoSvc",
+      "recommended": "Automatic"
+    },
+    {
+      "displayName": "Task Scheduler",
+      "serviceName": "Schedule",
+      "recommended": "Automatic"
+    },
+    {
+      "displayName": "Background Intelligent Transfer",
+      "serviceName": "BITS",
+      "recommended": "Manual"
+    },
+    {
+      "displayName": "Cryptographic Services",
+      "serviceName": "CryptSvc",
+      "recommended": "Automatic"
+    },
+    {
+      "displayName": "Device Management Enrollment",
+      "serviceName": "DmEnrollmentSvc",
+      "recommended": "Manual"
+    },
+    {
+      "displayName": "Network Location Awareness",
+      "serviceName": "NlaSvc",
+      "recommended": "Manual"
+    },
+    {
+      "displayName": "WinHTTP Web Proxy Auto-Discovery",
+      "serviceName": "WinHttpAutoProxySvc",
+      "recommended": "Manual"
+    },
+    {
+      "displayName": "Delivery Optimization",
+      "serviceName": "DoSvc",
+      "recommended": "Automatic"
+    },
+    {
+      "displayName": "Windows Installer",
+      "serviceName": "msiserver",
+      "recommended": "Manual"
+    },
+    {
+      "displayName": "Windows Modules Installer",
+      "serviceName": "TrustedInstaller",
+      "recommended": "Manual"
+    }
+  ],
+  "eventLogSources": {
+    "Microsoft Intune": {
+      "Device Management Enterprise Diagnostics Provider": {
+        "Admin": "Microsoft-Windows-DeviceManagement-Enterprise-Diagnostics-Provider/Admin",
+        "Autopilot": "Microsoft-Windows-DeviceManagement-Enterprise-Diagnostics-Provider/Autopilot",
+        "Enrollment": "Microsoft-Windows-DeviceManagement-Enterprise-Diagnostics-Provider/Enrollment",
+        "Operational": "Microsoft-Windows-DeviceManagement-Enterprise-Diagnostics-Provider/Operational",
+        "Sync": "Microsoft-Windows-DeviceManagement-Enterprise-Diagnostics-Provider/Sync"
+      },
+      "Hello for Business": "Microsoft-Windows-HelloForBusiness/Operational",
+      "AppxPackaging": "Microsoft-Windows-AppxPackaging/Operational",
+      "AppXDeployment": "Microsoft-Windows-AppXDeployment/Operational"
+    },
+    "Microsoft Entra ID": {
+      "AAD": "Microsoft-Windows-AAD/Operational",
+      "User Device Registration": "Microsoft-Windows-User Device Registration/Admin"
+    },
+    "Microsoft Defender": {
+      "Windows Defender": "Microsoft-Windows-Windows Defender/Operational",
+      "Windows Firewall": "Microsoft-Windows-Windows Firewall With Advanced Security/Firewall",
+      "SmartScreen": "Microsoft-Windows-SmartScreen/Debug",
+      "Sense": "Microsoft-Windows-SENSE/Operational",
+      "SenseIR": "Microsoft-Windows-SenseIR/Operational"
+    },
+    "Security & Compliance": {
+      "BitLocker": "Microsoft-Windows-BitLocker/BitLocker Management",
+      "Windows LAPS": "Microsoft-Windows-LAPS/Operational",
+      "AppLocker": {
+        "Packaged app-Deployment": "Microsoft-Windows-AppLocker/Packaged app-Deployment",
+        "Packaged app-Execution": "Microsoft-Windows-AppLocker/Packaged app-Execution",
+        "EXE and DLL": "Microsoft-Windows-AppLocker/EXE and DLL",
+        "MSI and Script": "Microsoft-Windows-AppLocker/MSI and Script"
+      }
+    },
+    "System Logs": {
+      "System": "System",
+      "Application": "Application",
+      "Setup": "Setup",
+      "Task Scheduler": "Microsoft-Windows-TaskScheduler/Operational",
+      "Shell Core": "Microsoft-Windows-Shell-Core/Operational"
+    }
+  }
+}
