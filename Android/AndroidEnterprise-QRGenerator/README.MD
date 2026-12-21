@@ -17,11 +17,15 @@ The **Android Enterprise QR Code Generator** is a PowerShell-based tool with a g
 
 ### User Interface
 
-![Android Enterprise QR Code Generator UI](Pictures/picture00.png)
+The enrollment and Wi-Fi settings appear on the left. **Generate QR Code**, **Debug**, and **Exit** are below the QR code preview on the right. The generator uses the same Fluent-inspired colors, card layout, and borderless window style as Intune Policy Manager.
+
+![Android Enterprise QR Code Generator with a sample enrollment QR code](Pictures/picture00.png)
 
 ### Debug Window
 
-![Android Enterprise QR Code Generator](Pictures/picture01.png)
+The Debug button opens the formatted and compressed JSON payload, with an option to copy the compressed version.
+
+![Debug window showing the formatted and compressed sample payload](Pictures/picture01.png)
 
 ### Why Use This Tool?
 
